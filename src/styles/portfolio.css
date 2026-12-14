@@ -222,13 +222,12 @@ h2 {
   transition: transform 0.3s, border-color 0.3s;
 }
 .tech-icon {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transform: scale(1.15);
+  width: 74%;
+  height: 74%;
+  object-fit: contain;
   display: block;
-  filter: brightness(0.9) saturate(0.8);
-  transition: filter 0.3s, transform 0.3s;
+  filter: none;
+  transition: transform 0.3s;
   padding: 0;
 }
 .carousel-item:hover {
@@ -236,7 +235,7 @@ h2 {
   border-color: var(--border-cyan);
 }
 .carousel-item:hover .tech-icon {
-  filter: brightness(1.2) saturate(1.2);
+  transform: scale(1.04);
 }
 .carousel-item.fallback {
   font-size: 0.75rem;
