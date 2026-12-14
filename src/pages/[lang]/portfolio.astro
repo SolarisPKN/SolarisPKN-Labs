@@ -38,7 +38,7 @@ const categorias: string[] = [...new Set<string>(skills.certificados.map((c) => 
 const academias: string[] = [...new Set<string>(skills.certificados.map((c) => String(c.academia)))];
 ---
 
-<Layout title="Portfolio - Pablo Marchetti Orayen" lang={lang} schema="person" certificates={skills.certificados} techSkills={skills.techIcons} coreSkills={skills.coreAreas.flatMap(area => area.items)}>
+<Layout title="Portfolio - Pablo Marchetti Orayen" description={t.seoDescription} seoType="profile" modifiedTime="2026-12-14" lang={lang} schema="person" certificates={skills.certificados} techSkills={skills.techIcons} coreSkills={skills.coreAreas.flatMap(area => area.items)}>
   <div class="portfolio-container">
 
     <!-- ===== HERO ===== -->
@@ -56,8 +56,7 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
           <a href="#conocimientos" class="hero-cta secondary">{t.hero.verConocimientos} <span aria-hidden="true">↓</span></a>
         </div>
         <div class="contact-info">
-          <p>📧 <a href="mailto:PabloKoutaNya@gmail.com">{t.contacto.email}</a></p>
-          <p>📱 {t.contacto.whatsappTexto}<a href="https://wa.me/541170095771">{t.contacto.whatsapp}</a></p>
+          <p>📧 <a href={"mailto:"+t.contacto.email}>{t.contacto.email}</a></p>
         </div>
         <div class="buttons-social">
           <a href="https://www.linkedin.com/in/solarispkn" target="_blank" rel="noopener noreferrer" class="btn-social">
@@ -139,7 +138,9 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
       </div>
     </section>
 
-    <!-- ===== EDUCATION ===== -->
+    <section class="glass reveal portfolio-projects" data-reveal aria-labelledby="portfolio-projects-title"><h2 id="portfolio-projects-title">{t.projects.title}</h2><p class="section-lead">{t.projects.description}</p><a class="hero-cta secondary" href={"/"+lang+"/projects/"}>{t.projects.link} ↗</a></section>
+<section class="glass reveal portfolio-activity" data-reveal aria-labelledby="github-activity-title" data-github-activity data-ui={JSON.stringify(t.githubActivity)} data-lang={lang}><h2 id="github-activity-title">{t.githubActivity.title}</h2><p class="section-lead">{t.githubActivity.description}</p><p data-activity-status role="status" aria-live="polite">{t.githubActivity.loading}</p><div class="github-activity-grid" data-activity-grid></div><button type="button" class="hero-cta secondary" data-activity-retry hidden>{t.githubActivity.retry}</button><a class="hero-cta secondary" href="https://github.com/SolarisPKN" target="_blank" rel="noopener noreferrer">{t.githubActivity.link} ↗</a></section>
+<!-- ===== EDUCATION ===== -->
     <section id="formacion" class="formacion glass reveal" data-reveal aria-labelledby="education-heading">
       <h2 id="education-heading">{t.formacion.titulo}</h2>
       <p class="section-lead">{t.formacion.intro}</p>
@@ -213,27 +214,27 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
 
     <!-- ===== CERTIFICACIONES ===== -->
     <section id="certificaciones" class="certificaciones glass reveal" data-reveal data-certificates={JSON.stringify(certificates)}>
-      <h2>{t.certificationsTitle}</h2>
+      <h2>{t.certificationsTitle}</h2><p class="section-lead">{t.certificationNote}</p>
 
       <!-- FILTROS -->
       <div class="cert-filters-horizontal">
         <input type="text" id="cert-search" class="cert-search" placeholder={t.certificationsSearch || 'Buscar...'} />
-        <select id="cert-filter-categoria" class="cert-filter" aria-label="Filtrar por categoría">
-          <option value="all">Todas las categorías</option>
+        <select id="cert-filter-categoria" class="cert-filter" aria-label={t.certUi.category}>
+          <option value="all">{t.certUi.allCategories}</option>
           {categorias.map(categoria => (
             <option value={categoria}>{categoria}</option>
           ))}
         </select>
-        <select id="cert-filter-subcategoria" class="cert-filter" aria-label="Filtrar por subcategoría">
-          <option value="all">Todas las subcategorías</option>
+        <select id="cert-filter-subcategoria" class="cert-filter" aria-label={t.certUi.subcategory}>
+          <option value="all">{t.certUi.allSubcategories}</option>
         </select>
-        <select id="cert-filter-academia" class="cert-filter" aria-label="Filtrar por academia">
-          <option value="all">Todas las academias</option>
+        <select id="cert-filter-academia" class="cert-filter" aria-label={t.certUi.academy}>
+          <option value="all">{t.certUi.allAcademies}</option>
           {academias.map(academia => (
             <option value={academia}>{academia}</option>
           ))}
         </select>
-        <button id="cert-clear-filters" class="btn-clear-filters">Limpiar filtros</button>
+        <button id="cert-clear-filters" class="btn-clear-filters">{t.certUi.clear}</button>
       </div>
 
       <!-- LAYOUT PRINCIPAL: dos columnas -->
@@ -251,12 +252,12 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
             />
           </div>
           <div class="cert-detalle-info">
-            <h3 id="certDetalleNombre">{defaultCert?.nombre || 'Selecciona un certificado'}</h3>
+            <h3 id="certDetalleNombre">{defaultCert?.nombre || t.certUi.empty}</h3>
             <p id="certDetalleAcademia">🏛️ {defaultCert?.academia || ''}</p>
             <p id="certDetalleCategoria">📂 {defaultCert?.categoria || ''}</p>
             <p id="certDetalleSubcategoria">🏷️ {defaultCert?.subcategoria || ''}</p>
-            <a id="certDetalleLink" href={defaultCert?.link || '#'} target="_blank" rel="noopener noreferrer">Ver certificado</a>
-            <span id="certDetalleId">ID: {defaultCert?.id || 'No disponible'}</span>
+            <a id="certDetalleLink" href={defaultCert?.link || '#'} target="_blank" rel="noopener noreferrer">{t.certUi.view}</a>
+            <span id="certDetalleId">{defaultCert?.id ? 'ID: ' + defaultCert.id : ''}</span>
           </div>
         </div>
 
@@ -288,8 +289,8 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
             </div>
           </div>
           <div class="carousel-controls-vertical">
-            <button id="carousel-up-vertical" class="carousel-btn">▲</button>
-            <button id="carousel-down-vertical" class="carousel-btn">▼</button>
+            <button id="carousel-up-vertical" aria-label={t.certUi.prev} class="carousel-btn">▲</button>
+            <button id="carousel-down-vertical" aria-label={t.certUi.next} class="carousel-btn">▼</button>
           </div>
         </div>
       </div>
@@ -322,6 +323,7 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
             <option value="area">{mindmap.ui.areas}</option>
             <option value="skill">{mindmap.ui.skills}</option>
           </select>
+          <select id="mindmap-status" aria-label={mindmap.ui.statusLabel}><option value="all">{mindmap.ui.statusAll}</option><option value="applied">{mindmap.ui.applied}</option><option value="learning">{mindmap.ui.learning}</option><option value="exploring">{mindmap.ui.exploring}</option></select>
           <button type="button" id="mindmap-mode">{mindmap.ui.full}</button>
           <button type="button" id="mindmap-reset">{mindmap.ui.reset}</button>
         </div>
@@ -350,11 +352,10 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
 
     <!-- ===== FOOTER ===== -->
     <footer class="contact-footer glass reveal" data-reveal>
-      <p>📧 <a href="mailto:PabloKoutaNya@gmail.com">{t.contacto.email}</a></p>
-      <p>📱 WhatsApp: <a href="https://wa.me/541170095771">{t.contacto.whatsapp}</a></p>
+      <p>📧 <a href={"mailto:"+t.contacto.email}>{t.contacto.email}</a></p>
       <a href={cvDownloadUrl} download class="btn-social download">{t.botones.descargarCV}</a>
       <div class="logos-footer">
-        <span>SolarisPKN</span>
+        <span>SolarisPKN · <time datetime="2026-12-14">{t.lastUpdated}</time></span>
       </div>
     </footer>
 
@@ -365,6 +366,7 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
     import { initTechCarousel } from '@scripts/techCarousel.js';
     import { initCertificates } from '@scripts/certificates.js';
     import { initMindMap } from '@scripts/mindmap.js';
+    import { initGithubActivity } from '@scripts/githubActivity.js';
 
     let cleanupPortfolio = () => {};
 
@@ -384,6 +386,7 @@ const academias: string[] = [...new Set<string>(skills.certificados.map((c) => S
         initTechCarousel(),
         initCertificates(certificates),
         initMindMap(),
+        initGithubActivity(),
       ].filter((cleanup) => typeof cleanup === 'function');
 
       cleanupPortfolio = () => {

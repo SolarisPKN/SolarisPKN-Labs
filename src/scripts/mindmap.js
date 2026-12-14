@@ -15,6 +15,7 @@ export function initMindMap() {
   const search = host.querySelector("#mindmap-search");
   const results = host.querySelector("#mindmap-results");
   const kind = host.querySelector("#mindmap-kind");
+  const status = host.querySelector("#mindmap-status");
   const detail = host.querySelector("#mindmap-detail");
   const counter = host.querySelector("#mindmap-counter");
   const modeButton = host.querySelector("#mindmap-mode");
@@ -45,6 +46,12 @@ export function initMindMap() {
   const setView = () => svg.setAttribute("viewBox", [view.x,view.y,view.w,view.h].join(" "));
   const aspect = () => Math.max(1.05,svg.clientWidth/Math.max(1,svg.clientHeight));
   const visible = () => {
+    if (status && status.value !== "all") {
+      const skills = graph.nodes.filter(n => n.type === "skill" && n.status === status.value);
+      const ids = new Set(["person", ...skills.map(n => n.id)]);
+      for (const n of skills) for (const id of linked.get(n.id)||[]) if (byId.get(id)?.type !== "skill") ids.add(id);
+      return graph.nodes.filter(n => ids.has(n.id));
+    }
     if (selectedType !== "all") {
       const items = graph.nodes.filter(n => n.type === selectedType || n.id === focused || n.id === "person");
       if (selectedType === "skill") return items.concat(graph.nodes.filter(n => n.type === "area" && !items.includes(n)));
@@ -175,10 +182,11 @@ export function initMindMap() {
   search.addEventListener("input",refreshSearch,{signal});
   search.addEventListener("keydown",evt=>{if(evt.key==="Enter"){const m=matches(search.value)[0];if(m){evt.preventDefault();select(m.id)}}},{signal});
   kind.addEventListener("change",()=>{
-    selectedType=kind.value;mode="all";modeButton.textContent=ui.focus;render();
+    selectedType=kind.value;if(status)status.value="all";mode="all";modeButton.textContent=ui.focus;render();
   },{signal});
+  status?.addEventListener("change",()=>{ focused="person";selectedType="all";kind.value="all";mode="all";modeButton.textContent=ui.focus;render(); },{signal});
   modeButton.addEventListener("click",()=>{
-    mode=mode==="all"?"focus":"all";selectedType="all";kind.value="all";
+    mode=mode==="all"?"focus":"all";selectedType="all";kind.value="all";if(status)status.value="all";
     modeButton.textContent=mode==="all"?ui.focus:ui.full;render();
   },{signal});
   host.querySelector("#mindmap-reset").addEventListener("click",()=>select("person"),{signal});

@@ -40,7 +40,7 @@ for (const [lang,data] of [['es',fullEs],['en',fullEn]]) {
   assert.match(data.formacion.grupos[0].institucion,/Adultos 2000/,'formal qualification missing '+lang);
   assert.match(data.formacion.grupos[4].institucion,/EXO/,'practice lab attribution missing '+lang);
   const taxonomy=JSON.parse(fs.readFileSync(path.join(root,'src/locales',lang,'portfolioskills.json'),'utf8'));
-  assert.equal(taxonomy.coreAreas.length,9,'knowledge grouping incomplete '+lang);
+  assert.equal(taxonomy.coreAreas.length,11,'knowledge grouping incomplete '+lang);
   assert.ok(taxonomy.coreAreas.every(x=>x.title&&x.icon&&x.items.length>=5&&x.items.length<=8),'knowledge grouping is too long or sparse '+lang);
 }
 const markup=fs.readFileSync(path.join(root,'src/pages/[lang]/portfolio.astro'),'utf8');

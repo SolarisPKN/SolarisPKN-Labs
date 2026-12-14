@@ -1,3 +1,4 @@
+import {githubActivityResponse} from './utils/github-activity.js';
 import {fetchRecentPublicPlaylist} from './utils/tech-playlist-feed.js';
 const supportedLanguages = new Set(['es', 'en']);
 
@@ -22,6 +23,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
+    if (path === '/api/github-activity') return githubActivityResponse(request, globalThis.caches?.default);
 
     // Public oEmbed titles for videos already visible in the playlist sidebar.
     // Fixed upstream host + validated video IDs; no Data API credential required.

@@ -28,7 +28,9 @@
     "select": "Seleccioná un nodo del mapa",
     "source": "Datos de JSON localizados; búsqueda relacional (no RAG vectorial).",
     "descriptionHeading": "Qué es y para qué sirve",
-    "descriptionHint": "Seleccioná cualquier nodo para conocerlo y explorar sus relaciones."
+    "descriptionHint": "Seleccioná cualquier nodo para conocerlo y explorar sus relaciones.",
+    "statusAll": "Todos los estados",
+    "statusLabel": "Estado de conocimiento"
   },
   "nodes": [
     {
@@ -1217,7 +1219,7 @@
       "type": "work",
       "label": "EXO",
       "period": "2026–",
-      "description": "Rol de Administrador de Sistemas iniciado en octubre de 2026; incluye tareas y laboratorios con SaltStack, Docker, Azure y Yocto."
+      "description": "Administración de sistemas, automatización, observabilidad, visión artificial, evaluación de hardware y QA en entornos de laboratorio."
     },
     {
       "id": "project:SolarisPKN-IA",
@@ -1357,6 +1359,214 @@
       "type": "project",
       "label": "solaris-learning-hub",
       "description": "Repositorio privado para ordenar experimentos, notas y materiales de aprendizaje técnico."
+    },
+    {
+      "id": "area:vision",
+      "type": "area",
+      "label": "Visión artificial",
+      "description": "Análisis de vídeo, reconocimiento de objetos y evaluación de modelos de inferencia."
+    },
+    {
+      "id": "area:qa",
+      "type": "area",
+      "label": "Evaluación y QA",
+      "description": "Pruebas reproducibles de calidad, rendimiento y comportamiento de sistemas técnicos."
+    },
+    {
+      "id": "skill:icinga2",
+      "type": "skill",
+      "label": "Icinga2",
+      "status": "applied",
+      "description": "Supervisión de hosts y servicios con alertas, estados de disponibilidad y métricas operativas."
+    },
+    {
+      "id": "skill:grafana",
+      "type": "skill",
+      "label": "Grafana",
+      "status": "applied",
+      "description": "Visualización de métricas mediante paneles, series temporales y análisis de comportamiento de servicios."
+    },
+    {
+      "id": "skill:influxdb",
+      "type": "skill",
+      "label": "InfluxDB",
+      "status": "applied",
+      "description": "Almacenamiento y consulta de series temporales para métricas de infraestructura y pruebas técnicas."
+    },
+    {
+      "id": "skill:frigate",
+      "type": "skill",
+      "label": "Frigate",
+      "status": "applied",
+      "description": "Evaluación en laboratorio de procesamiento de vídeo RTSP, detección de objetos y recursos de hardware."
+    },
+    {
+      "id": "skill:rtsp",
+      "type": "skill",
+      "label": "RTSP",
+      "status": "applied",
+      "description": "Configuración y diagnóstico de flujos de vídeo en tiempo real para pruebas de videovigilancia."
+    },
+    {
+      "id": "skill:lpr",
+      "type": "skill",
+      "label": "LPR",
+      "status": "learning",
+      "description": "Evaluación de reconocimiento de matrículas en vídeo y limitaciones de precisión de los modelos."
+    },
+    {
+      "id": "skill:yolo",
+      "type": "skill",
+      "label": "YOLO",
+      "status": "learning",
+      "description": "Evaluación de modelos de detección de objetos y sus características de latencia y precisión."
+    },
+    {
+      "id": "skill:openvino",
+      "type": "skill",
+      "label": "OpenVINO",
+      "status": "learning",
+      "description": "Evaluación de inferencia optimizada en hardware compatible para aplicaciones de visión artificial."
+    },
+    {
+      "id": "skill:tflite",
+      "type": "skill",
+      "label": "TensorFlow Lite",
+      "status": "learning",
+      "description": "Evaluación de modelos de inferencia ligera y consumo de recursos en aplicaciones de detección."
+    },
+    {
+      "id": "skill:nvdec",
+      "type": "skill",
+      "label": "NVIDIA NVDEC",
+      "status": "applied",
+      "description": "Uso y evaluación de decodificación de vídeo acelerada mediante hardware NVIDIA."
+    },
+    {
+      "id": "skill:qsv",
+      "type": "skill",
+      "label": "Intel Quick Sync",
+      "status": "learning",
+      "description": "Evaluación de la aceleración de vídeo Intel Quick Sync y sus efectos sobre el consumo de CPU."
+    },
+    {
+      "id": "skill:fio",
+      "type": "skill",
+      "label": "FIO",
+      "status": "applied",
+      "description": "Pruebas reproducibles de rendimiento de almacenamiento mediante cargas secuenciales y aleatorias."
+    },
+    {
+      "id": "skill:raid10",
+      "type": "skill",
+      "label": "RAID 10",
+      "status": "applied",
+      "description": "Evaluación comparativa de almacenamiento RAID 10, rendimiento y comportamiento de reconstrucción."
+    },
+    {
+      "id": "skill:smart",
+      "type": "skill",
+      "label": "SMART",
+      "status": "applied",
+      "description": "Lectura y análisis de indicadores SMART para diagnosticar el estado de discos y sus incidencias."
+    },
+    {
+      "id": "skill:smr-cmr",
+      "type": "skill",
+      "label": "SMR / CMR",
+      "status": "learning",
+      "description": "Comparación de tecnologías de grabación magnética y sus efectos en cargas de almacenamiento."
+    },
+    {
+      "id": "skill:secure-boot",
+      "type": "skill",
+      "label": "Secure Boot",
+      "status": "exploring",
+      "description": "Investigación de cadenas de arranque verificadas y compatibilidad de sistemas operativos embebidos."
+    },
+    {
+      "id": "skill:luks",
+      "type": "skill",
+      "label": "LUKS",
+      "status": "exploring",
+      "description": "Investigación de cifrado de volúmenes Linux, arranque y mecanismos de recuperación."
+    },
+    {
+      "id": "skill:bitlocker",
+      "type": "skill",
+      "label": "BitLocker",
+      "status": "learning",
+      "description": "Estudio del cifrado de volúmenes Windows y sus requisitos de seguridad y recuperación."
+    },
+    {
+      "id": "skill:netbird",
+      "type": "skill",
+      "label": "NetBird",
+      "status": "applied",
+      "description": "Uso de redes privadas superpuestas para conectividad y administración remota de equipos."
+    },
+    {
+      "id": "skill:openvpn",
+      "type": "skill",
+      "label": "OpenVPN",
+      "status": "applied",
+      "description": "Configuración y uso de conexiones VPN para acceso remoto a infraestructura autorizada."
+    },
+    {
+      "id": "skill:tailscale",
+      "type": "skill",
+      "label": "Tailscale",
+      "status": "applied",
+      "description": "Conectividad privada mediante redes superpuestas para acceso y administración remota."
+    },
+    {
+      "id": "skill:multiagent",
+      "type": "skill",
+      "label": "Orquestación multiagente",
+      "status": "learning",
+      "description": "Diseño experimental de coordinación de agentes, motores y tareas con supervisión humana."
+    },
+    {
+      "id": "skill:hybrid-rag",
+      "type": "skill",
+      "label": "RAG híbrido",
+      "status": "applied",
+      "description": "Integración de recuperación híbrida de conocimiento y memoria persistente en asistentes de IA."
+    },
+    {
+      "id": "skill:agent-security",
+      "type": "skill",
+      "label": "Seguridad de agentes",
+      "status": "learning",
+      "description": "Investigación de permisos, aislamiento, auditoría y límites de ejecución de agentes de IA."
+    },
+    {
+      "id": "skill:model-evaluation",
+      "type": "skill",
+      "label": "Evaluación de modelos",
+      "status": "learning",
+      "description": "Evaluación de modelos mediante pruebas de latencia, consumo de recursos y calidad de resultados."
+    },
+    {
+      "id": "skill:whisper",
+      "type": "skill",
+      "label": "Whisper",
+      "status": "learning",
+      "description": "Evaluación de transcripción automática de audio y su uso en procesamiento audiovisual."
+    },
+    {
+      "id": "skill:davinci",
+      "type": "skill",
+      "label": "DaVinci Resolve",
+      "status": "exploring",
+      "description": "Investigación de automatización experimental de flujos de edición y procesamiento multimedia."
+    },
+    {
+      "id": "skill:streamerbot",
+      "type": "skill",
+      "label": "Streamer.bot",
+      "status": "applied",
+      "description": "Integración de eventos y acciones para automatizar flujos de trabajo de transmisiones en directo."
     }
   ],
   "edges": [
@@ -3024,6 +3234,301 @@
       "source": "skill:github-actions",
       "target": "skill:ci-cd",
       "relation": "related"
+    },
+    {
+      "source": "person",
+      "target": "area:vision",
+      "relation": "includes"
+    },
+    {
+      "source": "person",
+      "target": "area:qa",
+      "relation": "includes"
+    },
+    {
+      "source": "skill:icinga2",
+      "target": "area:data",
+      "relation": "area"
+    },
+    {
+      "source": "skill:icinga2",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:grafana",
+      "target": "area:data",
+      "relation": "area"
+    },
+    {
+      "source": "skill:grafana",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:influxdb",
+      "target": "area:data",
+      "relation": "area"
+    },
+    {
+      "source": "skill:influxdb",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:frigate",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:frigate",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:rtsp",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:rtsp",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:lpr",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:lpr",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:yolo",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:yolo",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:openvino",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:openvino",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:tflite",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:tflite",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:nvdec",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:nvdec",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:qsv",
+      "target": "area:vision",
+      "relation": "area"
+    },
+    {
+      "source": "skill:qsv",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:fio",
+      "target": "area:qa",
+      "relation": "area"
+    },
+    {
+      "source": "skill:fio",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:raid10",
+      "target": "area:qa",
+      "relation": "area"
+    },
+    {
+      "source": "skill:raid10",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:smart",
+      "target": "area:qa",
+      "relation": "area"
+    },
+    {
+      "source": "skill:smart",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:smr-cmr",
+      "target": "area:qa",
+      "relation": "area"
+    },
+    {
+      "source": "skill:smr-cmr",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:secure-boot",
+      "target": "area:embedded",
+      "relation": "area"
+    },
+    {
+      "source": "skill:secure-boot",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:luks",
+      "target": "area:embedded",
+      "relation": "area"
+    },
+    {
+      "source": "skill:luks",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:bitlocker",
+      "target": "area:embedded",
+      "relation": "area"
+    },
+    {
+      "source": "skill:bitlocker",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:netbird",
+      "target": "area:base-1",
+      "relation": "area"
+    },
+    {
+      "source": "skill:netbird",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:openvpn",
+      "target": "area:base-1",
+      "relation": "area"
+    },
+    {
+      "source": "skill:openvpn",
+      "target": "work:exo",
+      "relation": "work"
+    },
+    {
+      "source": "skill:tailscale",
+      "target": "area:base-1",
+      "relation": "area"
+    },
+    {
+      "source": "skill:tailscale",
+      "target": "work:solarispkn",
+      "relation": "work"
+    },
+    {
+      "source": "skill:multiagent",
+      "target": "area:ai",
+      "relation": "area"
+    },
+    {
+      "source": "skill:multiagent",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
+    },
+    {
+      "source": "skill:hybrid-rag",
+      "target": "area:ai",
+      "relation": "area"
+    },
+    {
+      "source": "skill:hybrid-rag",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
+    },
+    {
+      "source": "skill:agent-security",
+      "target": "area:ai",
+      "relation": "area"
+    },
+    {
+      "source": "skill:agent-security",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
+    },
+    {
+      "source": "skill:model-evaluation",
+      "target": "area:qa",
+      "relation": "area"
+    },
+    {
+      "source": "skill:model-evaluation",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
+    },
+    {
+      "source": "skill:whisper",
+      "target": "area:base-6",
+      "relation": "area"
+    },
+    {
+      "source": "skill:whisper",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
+    },
+    {
+      "source": "skill:davinci",
+      "target": "area:base-6",
+      "relation": "area"
+    },
+    {
+      "source": "skill:davinci",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
+    },
+    {
+      "source": "skill:streamerbot",
+      "target": "area:base-6",
+      "relation": "area"
+    },
+    {
+      "source": "skill:streamerbot",
+      "target": "project:SolarisPKN-LiveTools",
+      "relation": "used"
+    },
+    {
+      "source": "skill:ffmpeg",
+      "target": "project:SolarisPKN-IA",
+      "relation": "used"
     }
   ]
 }

@@ -33,7 +33,8 @@
         "OpenWRT & Ubiquiti",
         "Firewalls & network segmentation",
         "TLS certificates",
-        "Monitoring & backups"
+        "Monitoring & backups",
+        "NetBird / Tailscale / OpenVPN"
       ]
     },
     {
@@ -64,12 +65,14 @@
       "icon": "🤖",
       "title": "Applied AI",
       "items": [
-        "Ollama & local models",
-        "MCP & tool integration",
-        "Agents & model routing",
-        "RAG & embeddings",
-        "AI-assisted automation",
-        "SolarisPKN-IA project"
+        "Ollama and local models",
+        "MCP and APIs: tool integration",
+        "Multi-agent orchestration and multi-model routing",
+        "Hybrid RAG, embeddings and persistent memory",
+        "Knowledge and dependency graphs",
+        "Permissions, isolation, auditing and human oversight",
+        "Model evaluation and inference latency",
+        "Supervised autonomy and cumulative learning (experimental)"
       ]
     },
     {
@@ -93,7 +96,9 @@
         "Multistreaming",
         "Creator tooling",
         "Broadcast automation",
-        "Cameras & video sources"
+        "Cameras & video sources",
+        "FFmpeg / Whisper",
+        "DaVinci Resolve (experimental automation)"
       ]
     },
     {
@@ -106,6 +111,28 @@
         "Wiring diagrams",
         "Fault diagnosis",
         "Automotive electronics"
+      ]
+    },
+    {
+      "icon": "🎥",
+      "title": "Computer vision & evaluation",
+      "items": [
+        "Frigate and RTSP",
+        "Object detection and LPR",
+        "YOLO, OpenVINO and TensorFlow Lite",
+        "NVIDIA CUDA / NVDEC and Intel QSV",
+        "Latency, FPS, accuracy and resource benchmarks"
+      ]
+    },
+    {
+      "icon": "📊",
+      "title": "Observability, storage & QA",
+      "items": [
+        "Icinga2, Grafana and InfluxDB",
+        "RAID 10, SMR and CMR",
+        "FIO and SMART",
+        "Reproducible testing, logs and documentation",
+        "Secure Boot, LUKS and BitLocker (research)"
       ]
     }
   ],
@@ -134,7 +161,31 @@
     "PHP",
     "Python",
     "VirtualBox",
-    "Hyper-V"
+    "Hyper-V",
+    "SaltStack",
+    "Azure",
+    "Yocto",
+    "Icinga",
+    "Grafana",
+    "InfluxDB",
+    "Frigate",
+    "NVIDIA",
+    "OpenVINO",
+    "Ollama",
+    "MCP",
+    "TypeScript",
+    "SQLite",
+    "FFmpeg",
+    "Whisper",
+    "DaVinci Resolve",
+    "Tailscale",
+    "NetBird",
+    "OpenVPN",
+    "ESP32",
+    "FIO",
+    "Linux LUKS",
+    "GitHub Actions",
+    "TensorFlow"
   ],
   "certificados": [
     {

@@ -14,9 +14,7 @@
     "Applied AI & IoT"
   ],
   "contacto": {
-    "email": "PabloKoutaNya@gmail.com",
-    "whatsappTexto": "WhatsApp: ",
-    "whatsapp": "11-7009-5771"
+    "email": "contacto@solarispkn.com.ar"
   },
   "botones": {
     "descargarCV": "Download CV"
@@ -39,13 +37,25 @@
         "titulo": "EXO",
         "cargo": "Systems Administrator",
         "fecha": "October 2026 – Present",
-        "texto": "Systems administration and hands-on learning in enterprise infrastructure. Labs involving SaltStack automation, Docker containers, Microsoft Azure, and embedded Linux builds with Yocto. Troubleshooting and technical documentation.",
+        "texto": "Systems administration and hands-on training in corporate infrastructure. SaltStack, Docker and Azure automation labs; observability with Icinga2, Grafana and InfluxDB; Frigate/RTSP video surveillance tests, object detection and LPR. GPU acceleration and inference model evaluation, RAID 10 performance testing with FIO and SMART analysis. Research into embedded Linux with Yocto, Secure Boot, LUKS and BitLocker. Troubleshooting, reproducible testing and technical documentation.",
         "tecnologias": [
+          "Linux",
           "SaltStack",
           "Docker",
           "Microsoft Azure",
-          "Linux",
-          "Yocto"
+          "Yocto",
+          "Icinga2",
+          "Grafana",
+          "InfluxDB",
+          "Frigate",
+          "RTSP",
+          "NVIDIA / NVDEC",
+          "Intel QSV",
+          "FIO",
+          "RAID 10",
+          "SMART",
+          "NetBird",
+          "OpenVPN"
         ],
         "logo": "Exo.webp",
         "initials": "EXO"
@@ -213,12 +223,46 @@
   },
   "coreAreasTitle": "Knowledge & hands-on expertise",
   "techCarouselTitle": "Technologies",
-  "certificationsTitle": "Certifications",
+  "certificationsTitle": "Training records & certificates",
   "certificationsFilter": "Filter by issuer",
   "certificationsSearch": "Search certification...",
   "philosophy": "The best technology solves a measurable problem. I research, test, measure, document and improve; AI is one tool in that process.",
   "mindMapTitle": "Skills Map",
   "mindMapPlaceholder": "Coming soon: interactive mind map of skills and technologies.",
   "mindMapSubtext": "This space will visually showcase the technologies, tools and competencies that define my professional experience.",
-  "coreAreasIntro": "Skills used across professional work, labs and personal projects. Grouped by real-world problems, not software versions."
+  "coreAreasIntro": "Skills used across professional work, labs and personal projects. Grouped by real-world problems, not software versions.",
+  "projects": {
+    "title": "Projects & labs",
+    "description": "Explore the SolarisPKN Labs catalog: applied AI, software engineering, automation, infrastructure, IoT, multimedia and technical research. Each project has its own description, technologies and development status.",
+    "link": "Explore all projects"
+  },
+  "githubActivity": {
+    "title": "GitHub development activity",
+    "description": "Recent commits from public SolarisPKN repositories, fetched when you visit the portfolio. Private repositories and other activity are not included.",
+    "loading": "Loading public activity…",
+    "empty": "No recent commits available.",
+    "error": "GitHub is temporarily unavailable.",
+    "link": "View activity on GitHub",
+    "updated": "Checked",
+    "cached": "Recently cached data",
+    "retry": "Retry",
+    "partial": "Partial activity",
+    "stale": "Older data (GitHub unavailable)"
+  },
+  "certUi": {
+    "allCategories": "All categories",
+    "allSubcategories": "All subcategories",
+    "allAcademies": "All academies",
+    "category": "Filter by category",
+    "subcategory": "Filter by subcategory",
+    "academy": "Filter by academy",
+    "clear": "Clear filters",
+    "empty": "Select a training record",
+    "view": "View record",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "certificationNote": "Courses and training records do not necessarily represent accredited professional certifications.",
+  "lastUpdated": "Updated December 14, 2026",
+  "seoDescription": "Professional portfolio of Pablo Marchetti Orayen: systems administration, infrastructure, automation, applied AI, observability, computer vision and technology projects."
 }

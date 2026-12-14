@@ -64,7 +64,7 @@ const mappedCredentials = certificates.map(cert => ({
   '@type': 'EducationalOccupationalCredential',
   'name': cert.nombre,
   'url': cert.link || undefined,
-  'credentialCategory': 'certification',
+  'credentialCategory': 'Training record',
   'recognizedBy': cert.academia ? { '@type': 'Organization', 'name': cert.academia } : undefined,
   'image': cert.imagen || undefined,
   'description': `${cert.categoria || ''} - ${cert.subcategoria || ''}`.trim() || undefined

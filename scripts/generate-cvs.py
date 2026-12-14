@@ -45,7 +45,7 @@ DATA = {
   'jobs':[
    ('EXO','Systems Administrator','Oct 2026 - Present',[
      'Enterprise infrastructure experience and supervised hands-on labs with Linux, SaltStack, Docker and Microsoft Azure.',
-     'Embedded Linux/Yocto investigation, environment troubleshooting and reproducible technical documentation.'
+     'Observability with Icinga2/Grafana/InfluxDB; Frigate/RTSP and GPU inference evaluation; RAID/FIO/SMART tests; embedded Linux/Yocto research and reproducible documentation.'
    ]),
    ('SolarisPKN','Founder - Infrastructure, Automation & Development','2015 - Present',[
      'Designed and administered Linux/Windows servers, VPS hosting, networks, DNS, HTTPS and Cloudflare services.',
@@ -83,7 +83,7 @@ DATA = {
   'practice':'Approach: root-cause analysis, hands-on tests, version control, documentation and improvement.',
   'ats':'Linux Administration | Windows Server | Systems Administration | IT Infrastructure | Technical Support | DevOps | SaltStack | Docker | Azure | Cloudflare | Networking | DNS | HTTPS/TLS | SSH | VPS | Automation | PowerShell | Git/GitHub | Incident Response | Troubleshooting | Backups | Documentation',
   'more':'More projects, technologies, certificates and supporting evidence:',
-  'footer':'SolarisPKN  |  CV based on detailed public portfolio  |  Updated October 2026',
+  'footer':'SolarisPKN  |  CV based on detailed public portfolio  |  Updated December 2026',
   'portfolio':'https://labs.solarispkn.com.ar/en/portfolio/'
  },
  'es':{
@@ -100,7 +100,7 @@ DATA = {
   'jobs':[
    ('EXO','Administrador de Sistemas','Oct 2026 - Actualidad',[
      'Experiencia en infraestructura corporativa y laboratorios prácticos supervisados con Linux, SaltStack, Docker y Azure.',
-     'Investigación de Linux embebido/Yocto, diagnóstico de entornos y documentación técnica reproducible.'
+     'Observabilidad con Icinga2/Grafana/InfluxDB; pruebas Frigate/RTSP e inferencia GPU; RAID/FIO/SMART; investigación Yocto y documentación reproducible.'
    ]),
    ('SolarisPKN','Fundador - Infraestructura, Automatización y Desarrollo','2015 - Actualidad',[
      'Diseñé y administré servidores Linux/Windows, VPS, redes, DNS, HTTPS y servicios Cloudflare.',
@@ -138,7 +138,7 @@ DATA = {
   'practice':'Enfoque: análisis de causas, pruebas prácticas, control de versiones, documentación y mejora continua.',
   'ats':'Administración Linux | Windows Server | Administración de Sistemas | Infraestructura IT | Soporte Técnico | DevOps | SaltStack | Docker | Azure | Cloudflare | Redes TCP/IP | DNS | HTTPS/TLS | SSH | VPS | Automatización | PowerShell | Git/GitHub | Gestión de Incidentes | Diagnóstico | Backups | Documentación',
   'more':'Más proyectos, tecnologías, certificaciones y evidencias:',
-  'footer':'SolarisPKN  |  CV basado en el portfolio público  |  Actualizado en octubre de 2026',
+  'footer':'SolarisPKN  |  CV basado en el portfolio público  |  Actualizado en diciembre de 2026',
   'portfolio':'https://labs.solarispkn.com.ar/es/portfolio/'
  }
 }
@@ -180,8 +180,8 @@ class Resume:
   t=self.data;s=t['sections']
   self.para('PABLO SEBASTIAN MARCHETTI ORAYEN','h1',after=1)
   self.para(t['roleline'],'subtitle',after=5)
-  self.para('Buenos Aires, Argentina &nbsp; | &nbsp; <link href="mailto:pablokoutanya@gmail.com" color="#006F7D">pablokoutanya@gmail.com</link> &nbsp; | &nbsp; <link href="https://www.linkedin.com/in/solarispkn" color="#006F7D">linkedin.com/in/solarispkn</link>','small',after=1)
-  self.para('<link href="https://github.com/SolarisPKN" color="#006F7D">github.com/SolarisPKN</link> &nbsp; | &nbsp; <link href="'+t['portfolio']+'" color="#006F7D">'+t['portfolio'].replace('https://','')+'</link> &nbsp; | &nbsp; +54 11 7009-5771','small',after=1)
+  self.para('Buenos Aires, Argentina &nbsp; | &nbsp; <link href="mailto:contacto@solarispkn.com.ar" color="#006F7D">contacto@solarispkn.com.ar</link> &nbsp; | &nbsp; <link href="https://www.linkedin.com/in/solarispkn" color="#006F7D">linkedin.com/in/solarispkn</link>','small',after=1)
+  self.para('<link href="https://github.com/SolarisPKN" color="#006F7D">github.com/SolarisPKN</link> &nbsp; | &nbsp; <link href="'+t['portfolio']+'" color="#006F7D">'+t['portfolio'].replace('https://','')+'</link> &nbsp; | &nbsp; ','small',after=1)
   self.heading(s[0]);self.para(t['profile'],'text',after=0)
   self.heading(s[1])
   for label,value in t['skills']:self.para('<b>'+label+':</b> '+value,'skill',after=2)

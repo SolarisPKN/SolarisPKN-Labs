@@ -1363,3 +1363,10 @@ h2 {
   .hero-cta { transition: none; }
   .hero-cta:hover { transform: none; }
 }
+/* Public development activity */
+.portfolio-projects,.portfolio-activity{padding:clamp(1rem,3vw,2rem)}
+.github-activity-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.8rem;margin:1rem 0}
+.github-commit-card{display:flex;flex-direction:column;gap:.45rem;padding:1rem;border:1px solid #8195a64d;border-radius:12px;color:inherit;text-decoration:none;background:#8195a60c;overflow-wrap:anywhere}
+.github-commit-card:hover,.github-commit-card:focus-visible{border-color:#46cba7;outline-offset:3px}
+.github-commit-card time,[data-activity-status]{font-size:.85rem;opacity:.82}
+.portfolio-activity [data-activity-retry][hidden]{display:none}

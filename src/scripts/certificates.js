@@ -97,7 +97,7 @@ export function initCertificates(certificates) {
     elements.subcategory.textContent = `🏷️ ${certificate.subcategoria || ''}`;
     elements.link.href = certificate.link || '#';
     elements.link.textContent = certificate.link ? text.open : text.noLink;
-    elements.id.textContent = `ID: ${certificate.id || text.unavailable}`;
+    elements.id.textContent = certificate.id && !/^(no disponible|not available|n.a|-)$/i.test(certificate.id) ? "ID: " + certificate.id : "";
   };
 
   const selectThumb = (index, pause = true) => {

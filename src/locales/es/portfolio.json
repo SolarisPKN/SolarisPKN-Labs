@@ -14,9 +14,7 @@
     "IA aplicada e IoT"
   ],
   "contacto": {
-    "email": "PabloKoutaNya@gmail.com",
-    "whatsappTexto": "WhatsApp: ",
-    "whatsapp": "11-7009-5771"
+    "email": "contacto@solarispkn.com.ar"
   },
   "botones": {
     "descargarCV": "Descargar CV"
@@ -39,13 +37,25 @@
         "titulo": "EXO",
         "cargo": "Administrador de Sistemas",
         "fecha": "Octubre de 2026 – Actualidad",
-        "texto": "Administración de sistemas y formación práctica en infraestructura corporativa. Laboratorios de automatización con SaltStack, contenedores Docker, entornos Microsoft Azure y compilación de Linux embebido con Yocto. Resolución de incidencias y documentación técnica.",
+        "texto": "Administración de sistemas y formación práctica en infraestructura corporativa. Laboratorios de automatización con SaltStack, Docker y Azure; observabilidad con Icinga2, Grafana e InfluxDB; pruebas de videovigilancia con Frigate, RTSP, detección de objetos y LPR. Evaluación de aceleración por GPU y modelos de inferencia, rendimiento de RAID 10 con FIO y análisis SMART. Investigación de Linux embebido con Yocto, Secure Boot, LUKS y BitLocker. Resolución de incidencias, pruebas reproducibles y documentación técnica.",
         "tecnologias": [
+          "Linux",
           "SaltStack",
           "Docker",
           "Microsoft Azure",
-          "Linux",
-          "Yocto"
+          "Yocto",
+          "Icinga2",
+          "Grafana",
+          "InfluxDB",
+          "Frigate",
+          "RTSP",
+          "NVIDIA / NVDEC",
+          "Intel QSV",
+          "FIO",
+          "RAID 10",
+          "SMART",
+          "NetBird",
+          "OpenVPN"
         ],
         "logo": "Exo.webp",
         "initials": "EXO"
@@ -213,12 +223,46 @@
   },
   "coreAreasTitle": "Áreas de conocimiento y práctica",
   "techCarouselTitle": "Tecnologías",
-  "certificationsTitle": "Certificaciones",
+  "certificationsTitle": "Constancias y certificaciones de formación",
   "certificationsFilter": "Filtrar por empresa",
   "certificationsSearch": "Buscar certificado...",
   "philosophy": "La mejor tecnología es la que resuelve un problema de forma verificable. Investigo, pruebo, mido, documento y mejoro; la IA es una herramienta más dentro de ese proceso.",
   "mindMapTitle": "Mapa de habilidades",
   "mindMapPlaceholder": "Próximamente: mapa interactivo de habilidades y tecnologías.",
   "mindMapSubtext": "Este espacio mostrará visualmente las tecnologías, herramientas y competencias que forman parte de mi experiencia profesional.",
-  "coreAreasIntro": "Competencias que utilizo en trabajo profesional, laboratorios y proyectos. Agrupadas por soluciones, no por versiones de software."
+  "coreAreasIntro": "Competencias que utilizo en trabajo profesional, laboratorios y proyectos. Agrupadas por soluciones, no por versiones de software.",
+  "projects": {
+    "title": "Proyectos y laboratorios",
+    "description": "Explorá el catálogo de SolarisPKN Labs: proyectos de IA aplicada, ingeniería de software, automatización, infraestructura, IoT, multimedia e investigación técnica. Cada proyecto cuenta con su propia descripción, tecnologías y estado.",
+    "link": "Explorar todos los proyectos"
+  },
+  "githubActivity": {
+    "title": "Actividad de desarrollo en GitHub",
+    "description": "Commits recientes de repositorios públicos de SolarisPKN, consultados al visitar el portfolio. No incluye repositorios privados ni representa toda la actividad.",
+    "loading": "Consultando actividad pública…",
+    "empty": "No hay commits recientes disponibles.",
+    "error": "GitHub no está disponible temporalmente.",
+    "link": "Ver actividad en GitHub",
+    "updated": "Consultado",
+    "cached": "Datos recientes en caché",
+    "retry": "Reintentar",
+    "partial": "Actividad parcial",
+    "stale": "Datos anteriores (GitHub no disponible)"
+  },
+  "certUi": {
+    "allCategories": "Todas las categorías",
+    "allSubcategories": "Todas las subcategorías",
+    "allAcademies": "Todas las academias",
+    "category": "Filtrar por categoría",
+    "subcategory": "Filtrar por subcategoría",
+    "academy": "Filtrar por academia",
+    "clear": "Limpiar filtros",
+    "empty": "Seleccioná una constancia",
+    "view": "Ver constancia",
+    "prev": "Anterior",
+    "next": "Siguiente"
+  },
+  "certificationNote": "Cursos y constancias de formación; no implican necesariamente una certificación profesional acreditada.",
+  "lastUpdated": "Actualizado el 14 de diciembre de 2026",
+  "seoDescription": "Portfolio profesional de Pablo Marchetti Orayen: administración de sistemas, infraestructura, automatización, IA aplicada, observabilidad, visión artificial y proyectos tecnológicos."
 }

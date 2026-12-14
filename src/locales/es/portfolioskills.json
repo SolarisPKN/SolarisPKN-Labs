@@ -33,7 +33,8 @@
         "OpenWRT y Ubiquiti",
         "Firewall y segmentación",
         "Certificados TLS",
-        "Monitoreo y copias de seguridad"
+        "Monitoreo y copias de seguridad",
+        "NetBird / Tailscale / OpenVPN"
       ]
     },
     {
@@ -65,11 +66,13 @@
       "title": "IA aplicada",
       "items": [
         "Ollama y modelos locales",
-        "MCP y conexión de herramientas",
-        "Agentes y enrutamiento de modelos",
-        "RAG y embeddings",
-        "Automatización asistida por IA",
-        "Proyecto SolarisPKN-IA"
+        "MCP y APIs: integración de herramientas",
+        "Orquestación multiagente y enrutamiento multimodelo",
+        "RAG híbrido, embeddings y memoria persistente",
+        "Grafos de conocimiento y dependencias",
+        "Permisos, aislamiento, auditoría y supervisión humana",
+        "Evaluación de modelos y latencia de inferencia",
+        "Autonomía supervisada y aprendizaje acumulativo (experimental)"
       ]
     },
     {
@@ -93,7 +96,9 @@
         "Multistreaming",
         "Herramientas para creadores",
         "Automatización de emisiones",
-        "Cámaras y fuentes de video"
+        "Cámaras y fuentes de video",
+        "FFmpeg / Whisper",
+        "DaVinci Resolve (automatización experimental)"
       ]
     },
     {
@@ -106,6 +111,28 @@
         "Diagramas eléctricos",
         "Diagnóstico de fallas",
         "Electrónica vehicular"
+      ]
+    },
+    {
+      "icon": "🎥",
+      "title": "Visión artificial y evaluación",
+      "items": [
+        "Frigate y RTSP",
+        "Detección de objetos y LPR",
+        "YOLO, OpenVINO y TensorFlow Lite",
+        "NVIDIA CUDA / NVDEC e Intel QSV",
+        "Benchmarks de latencia, FPS, precisión y recursos"
+      ]
+    },
+    {
+      "icon": "📊",
+      "title": "Observabilidad, almacenamiento y QA",
+      "items": [
+        "Icinga2, Grafana e InfluxDB",
+        "RAID 10, SMR y CMR",
+        "FIO y SMART",
+        "Pruebas reproducibles, registro y documentación",
+        "Secure Boot, LUKS y BitLocker (investigación)"
       ]
     }
   ],
@@ -134,7 +161,31 @@
     "PHP",
     "Python",
     "VirtualBox",
-    "Hyper-V"
+    "Hyper-V",
+    "SaltStack",
+    "Azure",
+    "Yocto",
+    "Icinga",
+    "Grafana",
+    "InfluxDB",
+    "Frigate",
+    "NVIDIA",
+    "OpenVINO",
+    "Ollama",
+    "MCP",
+    "TypeScript",
+    "SQLite",
+    "FFmpeg",
+    "Whisper",
+    "DaVinci Resolve",
+    "Tailscale",
+    "NetBird",
+    "OpenVPN",
+    "ESP32",
+    "FIO",
+    "Linux LUKS",
+    "GitHub Actions",
+    "TensorFlow"
   ],
   "certificados": [
     {
